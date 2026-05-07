@@ -1,0 +1,4 @@
+title = "AI Text Tool"
+emoji = "🔥"
+sdk = "flask"
+python_version = "3.11"
